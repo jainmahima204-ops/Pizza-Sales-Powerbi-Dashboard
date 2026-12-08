@@ -1,115 +1,99 @@
-🍕 Pizza Sales Analysis Dashboard
-📌 Project Overview
 
-The Pizza Sales Analysis Dashboard is a Power BI project designed to analyze pizza sales data and generate meaningful business insights. The dashboard provides an interactive view of sales performance, revenue, customer orders, pizza categories, sizes, and best- and worst-selling pizzas.
+# 🍕 Pizza Sales Analysis Dashboard
 
-The main objective of this project is to understand sales trends, identify top-performing and underperforming products, and help businesses make data-driven decisions to improve their sales performance.
+## 📌 Project Overview
 
-🎯 Project Objectives
-Analyze overall pizza sales and revenue performance.
-Track total revenue, total pizzas sold, and total orders.
-Identify the best-selling and worst-selling pizzas.
-Analyze sales performance by pizza category and size.
-Identify the busiest days and months for pizza orders.
-Understand monthly and daily order trends.
-Provide actionable insights through interactive visualizations.
-📂 Project Structure
-text
-Pizza-Sales-Report/
-│
-├── Best_Worst_Seller.png
-│
-├── Dashboard_Overview.png
-│
-├── PIZZA SALES REPORT.pbix
-│
-├── README.md
-│
-└── pizza_sales.csv
+The Pizza Sales Analysis Dashboard is an interactive
+Power BI project designed to analyze pizza sales data
+and generate meaningful business insights.
 
-📊 Dashboard Overview
+The project consists of two dashboard pages:
+1. Dashboard Overview
+2. Best & Worst Sellers
 
-The project contains two interactive dashboard views:
+It provides insights into sales performance, revenue,
+customer orders, pizza categories, sizes, sales trends,
+and product performance.
 
-1. Dashboard OvervieW
+## 🎯 Project Objectives
 
+- Analyze overall pizza sales and revenue.
+- Track key performance indicators (KPIs).
+- Identify the busiest days and months for orders.
+- Analyze sales by pizza category and size.
+- Identify the best-selling and worst-selling pizzas.
+- Generate actionable business insights.
 
-This dashboard provides an overview of the pizza sales performance.
+## 🛠️ Tools & Technologies
 
-Key Performance Indicators (KPIs):
+- Microsoft Power BI
+- Power Query
+- DAX
+- CSV Dataset
 
-Total Revenue
-Total Pizzas Sold
-Total Orders
-Average Order Value
-Average Pizzas Per Order
+## 📊 Key Performance Indicators (KPIs)
 
-Visualizations and Analysis:
+- Total Revenue: 793.87K
+- Total Pizzas Sold: 48K
+- Total Orders: 21K
+- Average Order Value: 38.31
+- Average Pizzas Per Order: 2.32
 
-Total Orders by Day: Identifies the days with the highest order volume.
-Total Orders by Month: Displays monthly order trends throughout the year.
-Total Sales by Pizza Category: Analyzes revenue contribution from different pizza categories.
-Total Sales by Pizza Size: Shows sales distribution across different pizza sizes.
-Total Pizzas Sold by Category: Compares the quantity sold across pizza categories.
-2. Best & Worst Seller Analysis
+## 📈 Dashboard Analysis
 
-!Best and Worst Seller Dashboard
+### 1. Dashboard Overview
 
-This dashboard focuses on identifying the best- and worst-performing pizzas.
+This page provides an overview of pizza sales
+performance and business trends.
 
-Best Seller Analysis:
+Key insights:
+- Friday records the highest number of orders.
+- July has the highest monthly order volume.
+- Classic pizza category contributes the highest
+  share of sales (26.92%).
+- Large-size pizzas contribute the highest
+  share of sales (45.85%).
+- Classic pizzas have the highest quantity sold.
 
-Top 5 Best Sellers by Revenue.
-Top 5 Best Sellers by Total Quantity.
-Top 5 Best Sellers by Total Orders.
+### 2. Best & Worst Sellers
 
-Worst Seller Analysis:
+This page focuses on product-level performance.
 
-Bottom 5 Sellers by Revenue.
-Bottom 5 Sellers by Total Quantity.
-Bottom 5 Sellers by Total Orders.
+Key analysis:
+- Top 5 best-selling pizzas by revenue.
+- Top 5 best-selling pizzas by quantity.
+- Top 5 best-selling pizzas by total orders.
+- Bottom 5 pizzas by revenue.
+- Bottom 5 pizzas by quantity.
+- Bottom 5 pizzas by total orders.
 
-This analysis helps identify the pizzas generating the highest and lowest business performance.
+## 🖥️ Dashboard Screenshots
 
-🛠️ Tools & Technologies Used
-Microsoft Power BI: Dashboard development and data visualization.
-Microsoft Excel / CSV: Dataset storage and data handling.
-Data Analysis: Identifying trends, patterns, and business insights.
-📁 Dataset
+### Dashboard Overview
 
-The project uses the pizza_sales.csv dataset as its primary data source.
+![Dashboard Overview](Screenshots/Dashboard_Overview.png)
 
-The dataset is used to analyze pizza sales performance across different categories, sizes, dates, and order-related metrics.
+### Best & Worst Sellers
 
-🔍 Key Business Insights
+![Best and Worst Sellers](Screenshots/Best_Worst_Sellers.png)
 
-The dashboards highlight several important findings:
+## 📁 Project Structure
 
-Friday and Saturday have high order volumes.
-July shows a strong monthly order trend.
-The Classic category contributes the most to total sales.
-Large-size pizzas account for the highest share of sales.
-The Classic Deluxe Pizza performs strongly in quantity and order rankings.
-The Barbecue Chicken Pizza is among the top performers in revenue.
-The Soppressata Pizza appears among the lowest performers across several metrics.
+- Dashboard: Power BI report file.
+- Dataset: Pizza sales dataset.
+- Screenshots: Dashboard preview images.
+- README.md: Project documentation.
 
-These findings can help businesses understand customer preferences and identify opportunities to improve product performance.
+## 💡 Business Insights & Value
 
-🚀 How to Use This Project
-Download or clone this repository.
-Download and install Microsoft Power BI Desktop.
-Open PIZZA SALES REPORT.pbix.
-If required, update the dataset source path to pizza_sales.csv.
-Refresh the data if prompted.
-Explore the interactive dashboards using the available filters and date slicers.
-💡 Conclusion
+The dashboard helps businesses:
+- Understand sales trends and customer ordering patterns.
+- Identify popular pizza categories and sizes.
+- Recognize top-performing and underperforming products.
+- Make informed, data-driven business decisions.
 
-This Pizza Sales Analysis project demonstrates how Power BI can transform raw sales data into meaningful and interactive business insights.
+## 👩‍💻 Author
 
-By analyzing revenue, order trends, pizza categories, pizza sizes, and product performance, the dashboard helps businesses better understand their sales patterns and make informed decisions.
+Mahima Jain
 
-Project Type: Data Analytics | Business Intelligence | Data Visualization
-
-Tool: Microsoft Power BI
-
-Dataset: Pizza Sales CSV
+GitHub: https://github.com/jainmahima204-ops
