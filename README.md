@@ -31,9 +31,8 @@ Pizza-Sales-Report/
 
 The project contains two interactive dashboard views:
 
-1. Dashboard Overview
+1. Dashboard OvervieW
 
-!Dashboard Overview
 
 This dashboard provides an overview of the pizza sales performance.
 
