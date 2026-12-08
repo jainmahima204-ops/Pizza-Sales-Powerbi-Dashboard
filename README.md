@@ -71,11 +71,12 @@ Key analysis:
 
 ### Dashboard Overview
 
-![Dashboard Overview](Screenshots/Dashboard_Overview.png)
+![Dashboard Overview](Dashboard_Overview.png)
+
 
 ### Best & Worst Sellers
 
-![Best and Worst Sellers](Screenshots/Best_Worst_Sellers.png)
+![Best and Worst Sellers](Best_Worst_Seller.png)
 
 ## 📁 Project Structure
 
